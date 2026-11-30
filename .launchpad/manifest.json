@@ -1,5 +1,7 @@
 {
   "prefix": "xmas26",
   "scoreboardUrl": "https://xm-8154c7e4cdf949ffad1f6a270fb06091.ecs.ca-central-1.on.aws",
-  "templateVersion": "1"
+  "templateVersion": "1",
+  "starter": "python",
+  "testCommand": "pytest"
 }
